@@ -31,7 +31,7 @@ python part2_pipeline.py
 
 ## Результаты части 2
 
-После запуска создаётся `results/<имя картины>/`:
+После запуска создается `results/<имя картины>/`:
 
 - `images/`  исходная картина и результаты отдельных стадий, включая `02_restored.png` и `03_enhanced.png`;
 - `comparisons/`  сравнения «до/после», этапы обработки, спектр ДПФ, частотные составляющие, гомоморфная фильтрация, вейвлет-разложение и морфологический анализ;
@@ -60,7 +60,7 @@ python part3_materials.py
 
 ## Blender: 3D-сцена и рендеры 
 
-Установите Blender. В терминале PowerShell (в том числе встроенном в Visual Studio) выполните, указав свой путь к `blender.exe`:
+Установите Blender. В терминале Visual Studio выполните, указав свой путь к `blender.exe`:
 
 ```powershell
 & "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe" -b -P part3_blender_scene.py -- --results results --out renders
